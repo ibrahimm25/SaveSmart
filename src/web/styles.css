@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #173a2d;
+  background: #f6f7f2;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+::selection { background: #d8ed75; color: #173a2d; }
+
+.page-width { width: min(1120px, calc(100% - 48px)); margin-inline: auto; }
+.hero-grid {
+  background-image: radial-gradient(circle at 1px 1px, rgba(23,58,45,.075) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+.suggestion-scroll { scrollbar-width: thin; }
+.fade-in { animation: fade-in .22s ease-out both; }
+@keyframes fade-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 640px) {
+  .page-width { width: min(100% - 32px, 1120px); }
+}

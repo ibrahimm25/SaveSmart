@@ -1,0 +1,9 @@
+[
+  {
+    "id": "alert-eggs-01",
+    "itemId": "grocery-eggs",
+    "targetPrice": 3,
+    "radiusMiles": 5,
+    "enabled": true
+  }
+]

@@ -1,0 +1,92 @@
+[
+  {
+    "id": "store-gas-01",
+    "name": "Lone Star Fuel",
+    "category": "gas",
+    "storeType": "gas_station",
+    "address": "2200 S Congress Ave, Austin, TX",
+    "lat": 30.2432,
+    "lng": -97.7518
+  },
+  {
+    "id": "store-gas-02",
+    "name": "QuickPump",
+    "category": "gas",
+    "storeType": "gas_station",
+    "address": "901 E 5th St, Austin, TX",
+    "lat": 30.2678,
+    "lng": -97.7363
+  },
+  {
+    "id": "store-grocery-01",
+    "name": "Fresh Fields Market",
+    "category": "groceries",
+    "storeType": "grocery_store",
+    "address": "1701 W 5th St, Austin, TX",
+    "lat": 30.2702,
+    "lng": -97.7577
+  },
+  {
+    "id": "store-grocery-02",
+    "name": "Value Basket",
+    "category": "groceries",
+    "storeType": "grocery_store",
+    "address": "1200 S Pleasant Valley Rd, Austin, TX",
+    "lat": 30.2495,
+    "lng": -97.7235
+  },
+  {
+    "id": "store-salon-01",
+    "name": "Southside Barber Co.",
+    "category": "haircuts",
+    "storeType": "salon_barber",
+    "address": "1800 S Congress Ave, Austin, TX",
+    "lat": 30.248,
+    "lng": -97.75
+  },
+  {
+    "id": "store-salon-02",
+    "name": "Luna Salon",
+    "category": "haircuts",
+    "storeType": "salon_barber",
+    "address": "501 E 6th St, Austin, TX",
+    "lat": 30.267,
+    "lng": -97.739
+  },
+  {
+    "id": "store-salon-03",
+    "name": "Little Chair Studio",
+    "category": "haircuts",
+    "storeType": "salon_barber",
+    "address": "2900 Guadalupe St, Austin, TX",
+    "lat": 30.296,
+    "lng": -97.741
+  },
+  {
+    "id": "store-food-01",
+    "name": "Taco Garden",
+    "category": "food",
+    "storeType": "restaurant",
+    "address": "1300 S 1st St, Austin, TX",
+    "lat": 30.253,
+    "lng": -97.754
+  },
+  {
+    "id": "store-food-02",
+    "name": "Eastside Kitchen",
+    "category": "food",
+    "storeType": "restaurant",
+    "address": "1000 E 11th St, Austin, TX",
+    "lat": 30.27,
+    "lng": -97.726
+  },
+  {
+    "id": "store-food-03",
+    "name": "Barton Bowl & Grill",
+    "category": "food",
+    "storeType": "restaurant",
+    "address": "1700 S Lamar Blvd, Austin, TX",
+    "lat": 30.25,
+    "lng": -97.769
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "id": "report-gas-001",
+    "itemId": "gas-regular",
+    "storeId": "store-gas-01",
+    "price": 2.89,
+    "userId": "demo-user-01",
+    "timestamp": "2026-11-29T19:40:00.000Z"
+  },
+  {
+    "id": "report-gas-002",
+    "itemId": "gas-regular",
+    "storeId": "store-gas-01",
+    "price": 2.89,
+    "userId": "demo-user-02",
+    "timestamp": "2026-11-29T20:10:00.000Z"
+  },
+  {
+    "id": "report-gas-003",
+    "itemId": "gas-regular",
+    "storeId": "store-gas-02",
+    "price": 2.95,
+    "userId": "demo-user-03",
+    "timestamp": "2026-11-29T18:25:00.000Z"
+  },
+  {
+    "id": "report-gas-004",
+    "itemId": "gas-regular",
+    "storeId": "store-gas-02",
+    "price": 2.95,
+    "userId": "demo-user-04",
+    "timestamp": "2026-11-29T19:05:00.000Z"
+  },
+  {
+    "id": "report-eggs-001",
+    "itemId": "grocery-eggs",
+    "storeId": "store-grocery-01",
+    "price": 3.49,
+    "userId": "demo-user-02",
+    "timestamp": "2026-11-28T15:15:00.000Z"
+  },
+  {
+    "id": "report-eggs-002",
+    "itemId": "grocery-eggs",
+    "storeId": "store-grocery-01",
+    "price": 3.49,
+    "userId": "demo-user-03",
+    "timestamp": "2026-11-29T10:30:00.000Z"
+  },
+  {
+    "id": "report-eggs-003",
+    "itemId": "grocery-eggs",
+    "storeId": "store-grocery-02",
+    "price": 3.19,
+    "userId": "demo-user-01",
+    "timestamp": "2026-11-29T12:00:00.000Z"
+  },
+  {
+    "id": "report-eggs-004",
+    "itemId": "grocery-eggs",
+    "storeId": "store-grocery-02",
+    "price": 3.19,
+    "userId": "demo-user-04",
+    "timestamp": "2026-11-29T13:20:00.000Z"
+  },
+  {
+    "id": "report-milk-001",
+    "itemId": "grocery-milk",
+    "storeId": "store-grocery-01",
+    "price": 3.79,
+    "userId": "demo-user-01",
+    "timestamp": "2026-11-29T08:40:00.000Z"
+  },
+  {
+    "id": "report-milk-002",
+    "itemId": "grocery-milk",
+    "storeId": "store-grocery-01",
+    "price": 3.79,
+    "userId": "demo-user-04",
+    "timestamp": "2026-11-29T09:10:00.000Z"
+  },
+  {
+    "id": "report-bread-001",
+    "itemId": "grocery-bread",
+    "storeId": "store-grocery-02",
+    "price": 2.49,
+    "userId": "demo-user-02",
+    "timestamp": "2026-11-28T18:15:00.000Z"
+  }
+]
